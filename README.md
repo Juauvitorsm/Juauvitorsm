@@ -40,12 +40,12 @@ Estudante de **Engenharia Aeronáutica** e de **Ciência de Dados**. Gosto de le
 ## 🚀 Projetos em destaque
 
 <p align="center">
-  <a href="https://github.com/Juauvitorsm/BACKEND_STARTUPS"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Juauvitorsm&repo=BACKEND_STARTUPS&theme=tokyonight&hide_border=true&locale=pt-br" alt="BACKEND_STARTUPS"/></a>
-  <a href="https://github.com/Juauvitorsm/streamlit_startups"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Juauvitorsm&repo=streamlit_startups&theme=tokyonight&hide_border=true&locale=pt-br" alt="streamlit_startups"/></a>
-  <a href="https://github.com/Juauvitorsm/api-integrada-fastapi"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Juauvitorsm&repo=api-integrada-fastapi&theme=tokyonight&hide_border=true&locale=pt-br" alt="api-integrada-fastapi"/></a>
-  <a href="https://github.com/Juauvitorsm/streamlit_integration"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Juauvitorsm&repo=streamlit_integration&theme=tokyonight&hide_border=true&locale=pt-br" alt="streamlit_integration"/></a>
-  <a href="https://github.com/Juauvitorsm/backend_employees"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Juauvitorsm&repo=backend_employees&theme=tokyonight&hide_border=true&locale=pt-br" alt="backend_employees"/></a>
-  <a href="https://github.com/Juauvitorsm/DesafioVexpenses"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Juauvitorsm&repo=DesafioVexpenses&theme=tokyonight&hide_border=true&locale=pt-br" alt="DesafioVexpenses"/></a>
+  <a href="https://github.com/Juauvitorsm/BACKEND_STARTUPS"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Juauvitorsm&repo=BACKEND_STARTUPS&theme=tokyonight&hide_border=true&locale=pt-br&v=2" alt="BACKEND_STARTUPS"/></a>
+  <a href="https://github.com/Juauvitorsm/streamlit_startups"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Juauvitorsm&repo=streamlit_startups&theme=tokyonight&hide_border=true&locale=pt-br&v=2" alt="streamlit_startups"/></a>
+  <a href="https://github.com/Juauvitorsm/api-integrada-fastapi"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Juauvitorsm&repo=api-integrada-fastapi&theme=tokyonight&hide_border=true&locale=pt-br&v=2" alt="api-integrada-fastapi"/></a>
+  <a href="https://github.com/Juauvitorsm/streamlit_integration"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Juauvitorsm&repo=streamlit_integration&theme=tokyonight&hide_border=true&locale=pt-br&v=2" alt="streamlit_integration"/></a>
+  <a href="https://github.com/Juauvitorsm/backend_employees"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Juauvitorsm&repo=backend_employees&theme=tokyonight&hide_border=true&locale=pt-br&v=2" alt="backend_employees"/></a>
+  <a href="https://github.com/Juauvitorsm/DesafioVexpenses"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Juauvitorsm&repo=DesafioVexpenses&theme=tokyonight&hide_border=true&locale=pt-br&v=2" alt="DesafioVexpenses"/></a>
 </p>
 
 ## 📈 Atividade
